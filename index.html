@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lutpi ganteng — Birthday Wish Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-frame">
+      <header class="top-bar">
+        <button
+          class="icon-btn"
+          id="btnInfo"
+          title="Info Acara"
+          aria-label="Info"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="3" />
+            <path
+              d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+            />
+          </svg>
+        </button>
+
+        <div class="top-right-actions">
+          <button
+            class="icon-btn"
+            id="btnAllWishes"
+            title="Lihat Semua Ucapan"
+            aria-label="Semua Ucapan"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"
+              />
+              <line x1="12" y1="11" x2="12" y2="17" />
+              <line x1="9" y1="14" x2="15" y2="14" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn"
+            id="btnSearchToggle"
+            title="Cari Ucapan"
+            aria-label="Cari"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero-section">
+        <h1>lutpi ganteng</h1>
+
+        <div class="input-row">
+          <div class="input-box">
+            <span class="prefix-symbol">#</span>
+            <input
+              type="text"
+              id="quickWishInput"
+              placeholder="Tulis ucapan singkatmu..."
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              class="paste-icon-btn"
+              id="btnOpenModalFromInput"
+              title="Buka Form Lengkap"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path
+                  d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                />
+              </svg>
+            </button>
+          </div>
+          <button
+            type="button"
+            class="add-btn"
+            id="btnOpenModal"
+            aria-label="Kirim Ucapan"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="12" y1="5" x2="12" y2="19" />
+              <line x1="5" y1="12" x2="19" y2="12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="search-bar-hidden" id="searchContainer">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari nama pengirim atau isi doa..."
+          />
+        </div>
+      </section>
+
+      <main class="collections-section">
+        <div class="section-header">
+          <h2>My Collections</h2>
+          <span class="total-badge" id="totalCountBadge">0 wishes</span>
+        </div>
+
+        <div class="folder-grid single-folder" id="folderGrid"></div>
+      </main>
+    </div>
+
+    <!-- MODAL FORM KIRIM UCAPAN -->
+    <div class="modal-backdrop" id="wishModal">
+      <div class="modal-card">
+        <div class="modal-top">
+          <h3>Tulis Ucapan Baru</h3>
+          <button class="close-btn" id="btnCloseModal">&times;</button>
+        </div>
+        <form id="wishForm">
+          <label for="senderName">Nama Kamu</label>
+          <input
+            type="text"
+            id="senderName"
+            placeholder="Misal: Raka / Bestie Kampus"
+            required
+            maxlength="40"
+          />
+
+          <label for="wishMessage">Pesan & Doa</label>
+          <textarea
+            id="wishMessage"
+            rows="4"
+            placeholder="Tulis harapan, doa, atau ucapan buat lutpi di sini..."
+            required
+            maxlength="500"
+          ></textarea>
+
+          <button type="submit" class="submit-btn" id="btnSubmitWish">
+            Kirim Ucapan
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL BACA SEMUA UCAPAN -->
+    <div class="modal-backdrop" id="listModal">
+      <div class="modal-card list-modal-card">
+        <div class="modal-top">
+          <h3 id="listModalTitle">Terimakasih kawan</h3>
+          <button class="close-btn" id="btnCloseListModal">&times;</button>
+        </div>
+        <div class="wishes-feed" id="wishesFeed"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
