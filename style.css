@@ -463,3 +463,15 @@ body {
   color: var(--text-muted);
   font-weight: 600;
 }
+
+.cat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.cat-container lottie-player {
+  width: 240px;
+  height: 170px;
+}
